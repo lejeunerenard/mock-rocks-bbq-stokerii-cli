@@ -1,0 +1,21 @@
+{
+  "name": "mock-rocks-bbq-stokerii-cli",
+  "main": "bin.js",
+  "pear": {
+    "name": "mock-rocks-bbq-stokerii-cli",
+    "type": "terminal"
+  },
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "dev": "pear run -d .",
+    "test": "brittle test/*.test.js"
+  },
+  "devDependencies": {
+    "brittle": "^3.0.0",
+    "pear-interface": "^1.0.0"
+  },
+  "dependencies": {
+    "mock-rocks-bbq-stokerii": "github:lejeunerenard/mock-rocks-bbq-stokerii"
+  }
+}
