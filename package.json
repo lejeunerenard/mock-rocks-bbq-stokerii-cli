@@ -16,6 +16,6 @@
     "pear-interface": "^1.0.0"
   },
   "dependencies": {
-    "mock-rocks-bbq-stokerii": "github:lejeunerenard/mock-rocks-bbq-stokerii"
+    "mock-rocks-bbq-stokerii": "github:lejeunerenard/mock-rocks-bbq-stokerii#add-current-type-increment"
   }
 }
